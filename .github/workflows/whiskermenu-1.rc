@@ -1,0 +1,6 @@
+favorites=colina-install.desktop,firefox-esr.desktop,thunar.desktop,xfce4-terminal.desktop,mousepad.desktop,colina-wine-setup.desktop
+button-title=Inicio
+button-icon=start-here
+show-button-title=true
+show-button-icon=true
+position-search-alternate=true
